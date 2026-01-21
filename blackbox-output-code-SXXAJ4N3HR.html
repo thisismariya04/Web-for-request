@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariya Shaikh - Freelance Copywriter</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7fa;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background: linear-gradient(to right, #007bff, #0056b3);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+            margin-top: 60px;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+        }
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .about, .portfolio, .contact {
+            background-color: white;
+            margin: 2rem 0;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .about h2, .portfolio h2, .contact h2 {
+            text-align: center;
+            color: #007bff;
+            margin-bottom: 2rem;
+        }
+        .about-content {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .about-content img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-right: 2rem;
+            object-fit: cover;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .portfolio-item {
+            background-color: #f8f9fa;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .portfolio-item h3 {
+            color: #007bff;
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .contact-form input, .contact-form textarea, .contact-form button {
+            width: 100%;
+            padding: 0.75rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact-form button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .contact-form button:hover {
+            background-color: #0056b3;
+        }
+        .contact-info {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .contact-info a {
+            color: #007bff;
+            text-decoration: none;
+            margin: 0 1rem;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+        }
+        footer a {
+            color: #007bff;
+            margin: 0 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <h1>Welcome to Mariya Shaikh's Copywriting Services</h1>
+        <p>Freelance Copywriter specializing in conversion copies for coaches and personal brands. Let's turn your ideas into compelling stories that drive results.</p>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <img src="https://via.placeholder.com/150" alt="Mariya Shaikh"> <!-- Replace with your photo URL -->
+            <div>
+                <p>Hi, I'm Mariya Shaikh, a passionate freelance copywriter with a knack for crafting conversion-focused content that resonates with audiences. I specialize in helping coaches and personal brands build authentic connections through powerful storytelling and persuasive copy. With years of experience in digital marketing and content creation, I turn complex ideas into simple, engaging narratives that convert leads into loyal followers.</p>
+                <p>When I'm not writing, you can find me exploring new ideas on my Substack or connecting with like-minded professionals on LinkedIn and X.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <h2>Portfolio</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <h3>Conversion Copy for Life Coach Brand</h3>
+                <p>Crafted a series of email sequences and landing pages that boosted sign-ups by 40%. Focused on emotional storytelling to connect with clients seeking personal growth.</p>
+            </div>
+            <div class="portfolio-item">
+                <h3>Social Media Copy for Personal Branding</h3>
+                <p>Developed engaging posts and bios for a wellness coach, increasing follower engagement by 50% and driving traffic to their coaching programs.</p>
+            </div>
+            <div class="portfolio-item">
+                <h3>Website Copy for Business Coach</h3>
+                <p>Rewrote homepage and service pages with conversion-optimized headlines and CTAs, resulting in a 25% increase in inquiries.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Request Service</h2>
+        <form class="contact-form" id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Describe your project or service request..." rows="5" required></textarea>
+            <button type="submit">Send Request</button>
+        </form>
+        <div class="contact-info">
+            <p>Get in touch directly:</p>
+            <p>Email: <a href="mailto:thisismariya04.shaikh@gmail.com">thisismariya04.shaikh@gmail.com</a></p>
+            <p>Phone: <a href="tel:7066150041">7066150041</a></p>
+            <p>Follow me: <a href="https://x.com/thisismariya_04" target="_blank">X (Twitter)</a> | <a href="https://www.linkedin.com/in/mariyashaikh04" target="_blank">LinkedIn</a> | <a href="https://substack.com/@deadalianrealms" target="_blank">Substack</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Mariya Shaikh. All rights reserved.</p>
+        <a href="https://x.com/thisismariya_04" target="_blank">X</a> | <a href="https://www.linkedin.com/in/mariyashaikh04" target="_blank">LinkedIn</a> | <a href="https://substack.com/@deadalianrealms" target="_blank">Substack</a>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your request! I\'ll get back to you soon.');
+            // In a real setup, send data to a server or service like Formspree.
+        });
+    </script>
+</body>
+</html>
